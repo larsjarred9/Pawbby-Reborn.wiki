@@ -16,6 +16,12 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 4. Retrieve your Device ID and Local Key.
 5. Enter the credentials into Pawbby Reborn.
 
+### Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- Node.js (required to run the Tuya CLI with `npm`)
+
 ---
 
 # Step 1: Connect your devices to the Smart Life app
@@ -99,7 +105,25 @@ These should be selected per default, but just in case they should be:
 
 # Step 4: Retrieve your Device ID and Local Key
 
-...
+**4A)** Install the Tuya CLI with Node:
+
+```bash
+npm install -g @tuyapi/cli
+```
+
+**4B)** Start the tuya-cli wizard:
+
+```bash
+tuya-cli wizard
+```
+**4C)**
+The Wizard will ask you for API credentials. What is meant here is the Access/Client ID and Access Secret/Client Secret. These can be found in the overview of your Cloud Project:
+
+<img width="988" height="641" alt="image" src="https://github.com/user-attachments/assets/455e99b0-8347-4c61-9ae7-c7c8b2fce32e" />
+
+It will then ask for a Virtual ID of any of your devices. It doesn't matter which you choose, as long as it is connected to the Tuya SmartLife app, it doesn't even have to be your Pawbby. It will commonly look like: 'bf********************'
+
+You can check your devices
 
 ---
 
