@@ -26,7 +26,7 @@ You might need to make an account to use the app. Once the Dashboard is visible 
 <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/706d0067-b58c-499a-8dee-f604716ee6f1" />
 <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/81b95960-bed6-452f-a85d-32ed446d22ff" />
 
-**1D)** You have now finished Step 1! 
+**1D)** You have now finished Step 1! 🎉
 
 Now that your devices are connected to a Tuya app, we need to connect it to a development project to retrieve the necessary data.
 
