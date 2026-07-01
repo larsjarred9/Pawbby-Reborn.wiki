@@ -65,6 +65,8 @@ These should be selected per default, but just in case they should be:
 - Smart Home Basic Service
 - [Deprecated]Smart Home Scene Linkage
 
+**2E)** You have now finished Step 2! 🎉 Now we will connect the dots.
+
 # Step 3: Connect Tuya Smart Life to Cloud Project
 
 **3A)** Inside your Cloud Project select "Devices"
@@ -79,11 +81,11 @@ These should be selected per default, but just in case they should be:
 <img width="569" height="449" alt="image" src="https://github.com/user-attachments/assets/85696981-9eca-4ae9-b140-d4070dda4476" />
 
 
-**3C)** Switch to the tab "All Devices" and confirm that your SmartLife app is now connected to your Tuya Cloud Project
+**3C)** Switch to the tab "All Devices" and confirm that your SmartLife app is now connected to your Tuya Cloud Project.
+
 <img width="925" height="464" alt="image" src="https://github.com/user-attachments/assets/63b98feb-f5d6-4f38-af81-7e6e1d5dcd53" />
 
-
-...
+**3D)** You have now finished Step 3! 🎉 This was the hard part. Now we can get the data we need!
 
 # Step 4: Retrieve your Device ID and Local Key
 
