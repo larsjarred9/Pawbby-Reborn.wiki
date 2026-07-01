@@ -1,6 +1,8 @@
 # Connect Your Pawbby
 
-To communicate directly with your Pawbby devices, Pawbby Reborn needs each device's **Device ID** and **Local Key**.
+To communicate directly with your Pawbby devices, Pawbby Reborn needs each device's: 
+- **Device ID** (also called **Virtual ID**)
+- **Local Key**
 
 This is a one-time setup. Once completed, Pawbby Reborn communicates directly with your devices over your local network and no longer relies on the Pawbby cloud.
 
@@ -12,8 +14,8 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ## Step 2: Create a Cloud Project on the Tuya IoT Platform
 
-Temporary guide:
-https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
+> **Temporary:** Until this guide is completed, please follow:
+> https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
 
 ## Step 3: Retrieve your Device ID and Local Key
 
