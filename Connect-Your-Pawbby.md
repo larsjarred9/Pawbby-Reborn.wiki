@@ -40,7 +40,7 @@ Now that your devices are connected to a Tuya app, we need to connect it to a de
 
 **2B)** Create a developer account, you will connect this account to your Tuya App setup from Step 1, so it might be a good idea to have matching email and country.
 
-**2C)** You should now be presented with the Developer dashboard.
+**2C)** You should now be presented with the Developer dashboard. From here we create a new Cloud Project.
 
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/85ebe715-173a-4172-a9f8-e334e1ff14fa" />
 
@@ -53,6 +53,17 @@ In the sidebar choose Cloud -> Project Management -> Create Cloud Project
 - Industry: Select **Smart Home**
 - Development Method: Select **Smart Home**
 - Data Center: Choose the one closest to you, it is important that this aligns with your Tuya Smart Life app on your device. Otherwise you won't be able to connect.
+
+**2D)** Authorize Services for your Cloud Project
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a28632c0-9a88-454b-9548-743b8ebed047" />
+
+These should be selected per default, but just in case they should be:
+- IoT Core
+- Authorization Token Management 
+- Data Dashboard Service
+- Smart Home Basic Service
+- [Deprecated]Smart Home Scene Linkage
 
 > **Temporary:** Until this guide is completed, please follow:
 > https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
