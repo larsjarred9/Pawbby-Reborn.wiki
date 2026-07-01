@@ -131,7 +131,7 @@ You can go back to the Tuya Developer Platform and select your Devices in the cl
 
 <img width="647" height="207" alt="image" src="https://github.com/user-attachments/assets/d1e246d8-c9af-46d7-b688-e9b52d6539d9" />
 
-# Step 4: Enter your Device ID and Local Key in Pawbby Reborn
+# Step 5: Enter your Device ID and Local Key in Pawbby Reborn
 
 ... TODO
 
