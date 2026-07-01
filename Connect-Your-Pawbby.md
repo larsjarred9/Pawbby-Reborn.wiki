@@ -23,7 +23,7 @@ You might need to make an account to use the app. Once the Dashboard is visible 
 
 **1C)** Press "Add Device" and wait for your Pawbby to show up.
 
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/706d0067-b58c-499a-8dee-f604716ee6f1" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/0b2c5bb0-bacc-4abc-b87b-e3c9b8382f56" />
 <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/81b95960-bed6-452f-a85d-32ed446d22ff" />
 
 Once your Pawbby has shown up, you can then add it. <br/>
@@ -65,10 +65,19 @@ These should be selected per default, but just in case they should be:
 - Smart Home Basic Service
 - [Deprecated]Smart Home Scene Linkage
 
-> **Temporary:** Until this guide is completed, please follow:
-> https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
-
 # Step 3: Connect Tuya Smart Life to Cloud Project
+
+**3A)** Inside your Cloud Project select "Devices"
+
+> If you receive an error here and can't enter, you might have applied the wrong data center to your project
+
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/82d19114-8b23-46f2-b8fc-451237fa87b5" />
+
+**3B)** Press "Add App Account" and scan the QR with your **Tuya SmartLife app**.
+
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/eb368a89-8fab-4fd3-94ff-fd58ef4ca2fe" />
+<img width="569" height="449" alt="image" src="https://github.com/user-attachments/assets/85696981-9eca-4ae9-b140-d4070dda4476" />
+
 
 ...
 
@@ -82,6 +91,7 @@ These should be selected per default, but just in case they should be:
 <summary><strong>Final Result</strong></summary>
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9b718780-b95c-40c3-9b10-29cd5da71f01" />
+
 
 - All of your Pawbby devices appear as **Online** in Pawbby Reborn.
 - You can control your litter boxes directly from Pawbby Reborn.
