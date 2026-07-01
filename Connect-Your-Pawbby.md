@@ -34,7 +34,16 @@ Once your Pawbby has shown up, you can then add it. <br/>
 
 Now that your devices are connected to a Tuya app, we need to connect it to a development project to retrieve the necessary data.
 
-## Step 2: Create a Cloud Project on the Tuya IoT Platform
+## Step 2: Create a Cloud Project on the Tuya Developer Platform
+
+**2A)** Start by opening https://auth.tuya.com/
+
+**2B)** Create a developer account, you will connect this account to your Tuya App setup from Step 1, so it might be a good idea to have matching email and country.
+
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d80f3432-52f4-4711-8c2e-a5df1cb824ae" />
+
+**2C)** 
+
 
 > **Temporary:** Until this guide is completed, please follow:
 > https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
@@ -48,7 +57,7 @@ Now that your devices are connected to a Tuya app, we need to connect it to a de
 <details>
 <summary><strong>Final Result</strong></summary>
 
-<img width="517" height="512" alt="image" src="https://github.com/user-attachments/assets/9b718780-b95c-40c3-9b10-29cd5da71f01" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9b718780-b95c-40c3-9b10-29cd5da71f01" />
 
 - All of your Pawbby devices appear as **Online** in Pawbby Reborn.
 - You can control your litter boxes directly from Pawbby Reborn.
