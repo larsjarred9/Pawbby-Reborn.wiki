@@ -7,3 +7,15 @@
 - You can utilize the functions from the Pawbby Reborn app to control your litter boxes
 
 </details>
+
+## Step 1: Connect your devices to Tuya Smart Life app
+
+TODO
+
+## Step 2: Create Cloud Project on Tuya's Developer Platform
+
+TODO
+
+## Step 3: Extract data from your Tuya Smart Life App
+
+TODO
