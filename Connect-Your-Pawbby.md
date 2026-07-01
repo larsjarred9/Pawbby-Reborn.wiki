@@ -4,7 +4,17 @@ To communicate directly with your Pawbby devices, Pawbby Reborn needs each devic
 - **Device ID** (also called **Virtual ID**)
 - **Local Key**
 
+These credentials are stored on your device but are not exposed by Pawbby's software. We'll use the Tuya IoT Platform once to retrieve them.
+
 This is a one-time setup. Once completed, Pawbby Reborn communicates directly with your devices over your local network and no longer relies on the Pawbby cloud.
+
+### What we'll do
+
+1. Connect your Pawbby devices to the Smart Life app.
+2. Create a Tuya Cloud Project.
+3. Link your Smart Life app to the Cloud Project.
+4. Retrieve your Device ID and Local Key.
+5. Enter the credentials into Pawbby Reborn.
 
 ---
 
