@@ -12,7 +12,8 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ## Step 2: Create a Cloud Project on the Tuya IoT Platform
 
-...
+Temporary guide:
+https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
 
 ## Step 3: Retrieve your Device ID and Local Key
 
