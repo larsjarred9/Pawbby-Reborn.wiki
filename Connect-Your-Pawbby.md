@@ -123,7 +123,11 @@ The Wizard will ask you for API credentials. What is meant here is the Access/Cl
 
 It will then ask for a Virtual ID of any of your devices. It doesn't matter which you choose, as long as it is connected to the Tuya SmartLife app, it doesn't even have to be your Pawbby. It will commonly look like: 'bf********************'
 
-You can check your devices
+You can go back to the Tuya Developer Platform and select your Devices in the cloud project to see all connected, and just pick any.
+
+**4D)** You can now see the **DeviceID** and **local Key** for all your connected devices! 
+
+<img width="647" height="207" alt="image" src="https://github.com/user-attachments/assets/d1e246d8-c9af-46d7-b688-e9b52d6539d9" />
 
 ---
 
