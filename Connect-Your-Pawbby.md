@@ -46,6 +46,13 @@ Now that your devices are connected to a Tuya app, we need to connect it to a de
 
 In the sidebar choose Cloud -> Project Management -> Create Cloud Project
 
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/3dcd4d3b-f2d5-4f9a-8cc5-4cf992efa658" />
+
+- Project name: Whatever you feel like
+- Description: skip 
+- Industry: Select **Smart Home**
+- Development Method: Select **Smart Home**
+- Data Center: Choose the one closest to you, it is important that this aligns with your Tuya Smart Life app on your device. Otherwise you won't be able to connect.
 
 > **Temporary:** Until this guide is completed, please follow:
 > https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
