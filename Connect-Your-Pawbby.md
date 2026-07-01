@@ -40,9 +40,11 @@ Now that your devices are connected to a Tuya app, we need to connect it to a de
 
 **2B)** Create a developer account, you will connect this account to your Tuya App setup from Step 1, so it might be a good idea to have matching email and country.
 
-<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/d80f3432-52f4-4711-8c2e-a5df1cb824ae" />
+**2C)** You should now be presented with the Developer dashboard.
 
-**2C)** 
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/85ebe715-173a-4172-a9f8-e334e1ff14fa" />
+
+In the sidebar choose Cloud -> Project Management -> Create Cloud Project
 
 
 > **Temporary:** Until this guide is completed, please follow:
