@@ -8,7 +8,7 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ---
 
-## Step 1: Connect your devices to the Smart Life app
+# Step 1: Connect your devices to the Smart Life app
 
 **1A)** Acquire the SmartLife app from Tuya to your smartphone. There are multiple Tuya apps, so ensure you download the correct one:
 - [Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=da)
@@ -34,7 +34,7 @@ Once your Pawbby has shown up, you can then add it. <br/>
 
 Now that your devices are connected to a Tuya app, we need to connect it to a development project to retrieve the necessary data.
 
-## Step 2: Create a Cloud Project on the Tuya Developer Platform
+# Step 2: Create a Cloud Project on the Tuya Developer Platform
 
 **2A)** Start by opening https://auth.tuya.com/
 
@@ -68,7 +68,11 @@ These should be selected per default, but just in case they should be:
 > **Temporary:** Until this guide is completed, please follow:
 > https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md
 
-## Step 3: Retrieve your Device ID and Local Key
+# Step 3: Connect Tuya Smart Life to Cloud Project
+
+...
+
+# Step 4: Retrieve your Device ID and Local Key
 
 ...
 
