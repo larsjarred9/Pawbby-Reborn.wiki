@@ -10,7 +10,25 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ## Step 1: Connect your devices to the Smart Life app
 
-...
+**1A)** Acquire the SmartLife app from Tuya to your smartphone. There are multiple Tuya apps, so ensure you download the correct one:
+- [Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=da)
+- [iOS](https://apps.apple.com/dk/app/smartlife-smart-living/id1115101477?l=da)
+
+You might need to make an account to use the app. Once the Dashboard is visible to you, continue to **1B**
+
+**1B)** Make your Pawbby Litter Box ready to pair with the app.
+- On the physical display of your Pawbby, iterate until you find "Connect to Wi-fi"
+- Press "✓" on the Display, and the Wi-fi 🛜 icon should start animating on your box
+- Proceed to **1C** 
+
+**1C)** Press "Add Device" and wait for your Pawbby to show up.
+
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/706d0067-b58c-499a-8dee-f604716ee6f1" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/81b95960-bed6-452f-a85d-32ed446d22ff" />
+
+**1D)** You have now finished Step 1! 
+
+Now that your devices are connected to a Tuya app, we need to connect it to a development project to retrieve the necessary data.
 
 ## Step 2: Create a Cloud Project on the Tuya IoT Platform
 
