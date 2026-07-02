@@ -40,5 +40,5 @@ Start here if you're installing Pawbby Reborn for the first time.
 
 ## ❤️ Need help?
 
-- 💬 Join our Discord community
+- 💬 [Join our Discord community](https://discord.com/invite/Tw43AKZkge)
 - ⬆️ Make sure you're running the latest version
