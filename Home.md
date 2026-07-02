@@ -35,10 +35,3 @@ Start here if you're installing Pawbby Reborn for the first time.
 | 🛠️ **[NPM Setup](NPM-Setup-(Development))** | Development environment |
 | 🔌 **[Connect Your Pawbby](Connect-Your-Pawbby)** | Connect your litter boxes and retrieve your Device ID & Local Key |
 | 🌍 **[Accessing Pawbby Reborn Away From Home](Accessing-Pawbby-Reborn-Away-From-Home)** | Secure remote access using Tailscale or port forwarding |
-
----
-
-## ❤️ Need help?
-
-- 💬 [Join our Discord community](https://discord.com/invite/Tw43AKZkge)
-- ⬆️ Make sure you're running the latest version
