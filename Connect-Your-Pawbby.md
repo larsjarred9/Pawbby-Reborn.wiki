@@ -160,12 +160,6 @@ You can go back to the Tuya Developer Platform and select your Devices in the cl
 
 </details>
 
-
-> 💡 **Tip**
->
-> You can now delete the app and your Tuya Development account. These are no longer needed, now that you have your **Local Key**. 
-It might be a good idea to store your Local Key and Device IDs in a password manager, in case you ever have to reset your Pawbby Reborn.
-
 > ⚠️ **Warning**
 >
 > Resetting or re-pairing your Pawbby (for example by reconnecting it to Wi-Fi or performing a factory reset) generates a **new Local Key**.
