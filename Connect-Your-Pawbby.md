@@ -159,3 +159,9 @@ You can go back to the Tuya Developer Platform and select your Devices in the cl
 - The Tuya Cloud Project is no longer required for normal use.
 
 </details>
+
+
+> 💡 **Tip**
+>
+> You can now delete the app and your Tuya Development account. These are no longer needed, now that you have your **Local Key**. 
+It might be a good idea to store your Local Key and Device IDs in a password manager, in case you ever have to reset your Pawbby Reborn.
