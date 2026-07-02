@@ -18,10 +18,8 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 5. ⚙️ [Enter your credentials into Pawbby Reborn](#️-step-5-enter-your-device-id-and-local-key-in-pawbby-reborn)
 
 ### 📋 Prerequisites
-
-Before you begin, ensure you have the following installed:
-
-- Node.js (required to run the Tuya CLI with `npm`)
+Before you begin, ensure your system has the following installed:
+- 📦 **npm** (Node Package Manager)
 
 ---
 
