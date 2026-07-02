@@ -19,6 +19,7 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ### 📋 Prerequisites
 Before you begin, ensure your system has the following installed:
+- 🟢 **Node.js** (includes `npm`, which we'll use to install the Tuya CLI)
 - 📦 **npm** (Node Package Manager)
 
 ---
