@@ -1,4 +1,4 @@
-# Connect Your Pawbby
+# 🔌 Connect Your Pawbby
 ## Overview
 
 To communicate directly with your Pawbby devices, Pawbby Reborn needs each device's: 
