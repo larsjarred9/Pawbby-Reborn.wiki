@@ -8,40 +8,37 @@ This wiki contains setup guides, deployment options, and additional documentatio
 
 ## 🚀 New here?
 
-Start here if you're installing Pawbby Reborn for the first time:
+Start here if you're installing Pawbby Reborn for the first time.
 
-1. 📱 Choose a deployment method
-   - 🚀 PM2 Deployment (Recommended)
-   - 🐳 Docker Deployment (Advanced)
-   - 🛠️ NPM Setup (Development)
+### 1️⃣ Choose a deployment method
 
-2. 🔌 Connect your Pawbby
-   - Pair your litter boxes with Smart Life
-   - Create a Tuya Cloud Project
-   - Retrieve your Device ID and Local Key
+- 🚀 **[PM2 Deployment (Recommended)](PM2-Deployment-(Recommended))**
+- 🐳 **[Docker Deployment (Advanced)](Docker-Deployment-(Advanced))**
+- 🛠️ **[NPM Setup (Development)](NPM-Setup-(Development))**
 
-3. 🌍 Access Pawbby remotely *(optional)*
-   - Tailscale (recommended)
-   - Port forwarding (advanced)
+### 2️⃣ Connect your Pawbby
+
+- 🔌 **[Connect Your Pawbby](Connect-Your-Pawbby)**
+
+### 3️⃣ (Optional) Access Pawbby remotely
+
+- 🌍 **[Accessing Pawbby Reborn Away From Home](Accessing-Pawbby-Reborn-Away-From-Home)**
 
 ---
 
-## 📖 Guides
+## 📖 All Guides
 
 | Guide | Description |
 |-------|-------------|
-| 🚀 PM2 Deployment | Recommended installation for most users |
-| 🐳 Docker Deployment | Containerized installation |
-| 🛠️ NPM Setup | Development environment |
-| 🔌 Connect Your Pawbby | Connect your litter boxes to Pawbby Reborn |
-| 🌍 Remote Access | Access Pawbby Reborn away from home |
+| 🚀 **[PM2 Deployment](PM2-Deployment-(Recommended))** | Recommended installation for most users |
+| 🐳 **[Docker Deployment](Docker-Deployment-(Advanced))** | Containerized installation |
+| 🛠️ **[NPM Setup](NPM-Setup-(Development))** | Development environment |
+| 🔌 **[Connect Your Pawbby](Connect-Your-Pawbby)** | Connect your litter boxes and retrieve your Device ID & Local Key |
+| 🌍 **[Accessing Pawbby Reborn Away From Home](Accessing-Pawbby-Reborn-Away-From-Home)** | Secure remote access using Tailscale or port forwarding |
 
 ---
 
 ## ❤️ Need help?
 
-If you run into issues:
-
-- Open a GitHub Issue
-- Join our Discord community
-- Check that you're using the latest version
+- 💬 Join our Discord community
+- ⬆️ Make sure you're running the latest version
