@@ -1,5 +1,5 @@
 # 🔌 Connect Your Pawbby
-## Overview
+## 📖 Overview
 
 To communicate directly with your Pawbby devices, Pawbby Reborn needs each device's: 
 - **Device ID** (also called **Virtual ID**)
@@ -9,15 +9,15 @@ These credentials are stored on your device but are not exposed by Pawbby's soft
 
 This is a one-time setup. Once completed, Pawbby Reborn communicates directly with your devices over your local network and no longer relies on the Pawbby cloud.
 
-### What we'll do
+### 🎯 What we'll do
 
-1. Connect your Pawbby devices to the Smart Life app.
-2. Create a Tuya Cloud Project.
-3. Link your Smart Life app to the Cloud Project.
-4. Retrieve your Device ID and Local Key.
-5. Enter the credentials into Pawbby Reborn.
+1. 📱 Connect your Pawbby devices to Smart Life.
+2. ☁️ Create a Tuya Cloud Project.
+3. 🔗 Link Smart Life to the Cloud Project.
+4. 🔑 Retrieve your Device ID and Local Key.
+5. ⚙️ Enter the credentials into Pawbby Reborn.
 
-### Prerequisites
+### 📋 Prerequisites
 
 Before you begin, ensure you have the following installed:
 
@@ -25,7 +25,7 @@ Before you begin, ensure you have the following installed:
 
 ---
 
-## Step 1: Connect your devices to the Smart Life app
+## 📱 Step 1: Connect your devices to the Smart Life app
 
 **1A)** Acquire the SmartLife app from Tuya to your smartphone. There are multiple Tuya apps, so ensure you download the correct one:
 - [Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=da)
@@ -45,13 +45,15 @@ You might need to make an account to use the app. Once the Dashboard is visible 
 
 Once your Pawbby has shown up, you can then add it. <br/>
 
-> This process can take a few minutes, and if your cats decide to go poopy while you do it, the process may fail. Just retry, it will work eventually.
+> 💡 **Tip**
+>
+> This process can take a few minutes. If one of your cats decides it's the perfect time to use the litter box, pairing may fail. Simply try again—it should eventually succeed.
 
 **1D)** You have now finished Step 1! 🎉
 
 Now that your devices are connected to a Tuya app, we need to connect it to a development project to retrieve the necessary data.
 
-## Step 2: Create a Cloud Project on the Tuya Developer Platform
+## ☁️ Step 2: Create a Cloud Project on the Tuya Developer Platform
 
 **2A)** Start by opening https://auth.tuya.com/
 
@@ -86,7 +88,7 @@ These should be selected per default, but just in case they should be:
 
 **2E)** You have now finished Step 2! 🎉 Now we will connect the dots.
 
-## Step 3: Connect Tuya Smart Life to Cloud Project
+## 🔗 Step 3: Connect Tuya Smart Life to Cloud Project
 
 **3A)** Inside your Cloud Project select "Devices"
 
@@ -106,7 +108,7 @@ These should be selected per default, but just in case they should be:
 
 **3D)** You have now finished Step 3! 🎉 This was the hard part. Now we can get the data we need!
 
-## Step 4: Retrieve your Device ID and Local Key
+## 🔑 Step 4: Retrieve your Device ID and Local Key
 
 **4A)** Install the Tuya CLI with Node:
 
