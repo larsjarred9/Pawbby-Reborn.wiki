@@ -11,11 +11,11 @@ This is a one-time setup. Once completed, Pawbby Reborn communicates directly wi
 
 ### 🎯 What we'll do
 
-1. 📱 Connect your Pawbby devices to Smart Life.
-2. ☁️ Create a Tuya Cloud Project.
-3. 🔗 Link Smart Life to the Cloud Project.
-4. 🔑 Retrieve your Device ID and Local Key.
-5. ⚙️ Enter the credentials into Pawbby Reborn.
+1. 📱 [Connect your Pawbby devices to Smart Life](#-step-1-connect-your-devices-to-the-smart-life-app)
+2. ☁️ [Create a Tuya Cloud Project](#-step-2-create-a-cloud-project-on-the-tuya-developer-platform)
+3. 🔗 [Link Smart Life to your Cloud Project](#-step-3-connect-tuya-smart-life-to-cloud-project)
+4. 🔑 [Retrieve your Device ID and Local Key](#-step-4-retrieve-your-device-id-and-local-key)
+5. ⚙️ [Enter your credentials into Pawbby Reborn](#️-step-5-enter-your-device-id-and-local-key-in-pawbby-reborn)
 
 ### 📋 Prerequisites
 
