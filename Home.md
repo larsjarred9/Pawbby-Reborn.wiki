@@ -32,6 +32,6 @@ Start here if you're installing Pawbby Reborn for the first time.
 |-------|-------------|
 | 🚀 **[PM2 Deployment](PM2-Deployment-(Recommended))** | Recommended installation for most users |
 | 🐳 **[Docker Deployment](Docker-Deployment-(Advanced))** | Containerized installation |
-| 🛠️ **[NPM Setup](NPM-Setup-(Development))** | Development environment |
+| 💻 **[NPM Setup](NPM-Setup-(Development))** | Development environment |
 | 🔌 **[Connect Your Pawbby](Connect-Your-Pawbby)** | Connect your litter boxes and retrieve your Device ID & Local Key |
 | 🌍 **[Accessing Pawbby Reborn Away From Home](Accessing-Pawbby-Reborn-Away-From-Home)** | Secure remote access using Tailscale or port forwarding |
