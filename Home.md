@@ -14,7 +14,7 @@ Start here if you're installing Pawbby Reborn for the first time.
 
 - 🚀 **[PM2 Deployment (Recommended)](PM2-Deployment-(Recommended))**
 - 🐳 **[Docker Deployment (Advanced)](Docker-Deployment-(Advanced))**
-- 🛠️ **[NPM Setup (Development)](NPM-Setup-(Development))**
+- 💻 **[NPM Setup (Development)](NPM-Setup-(Development))**
 
 ### 2️⃣ Connect your Pawbby
 
