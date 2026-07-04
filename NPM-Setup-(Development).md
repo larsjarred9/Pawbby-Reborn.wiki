@@ -1,4 +1,4 @@
-# 🛠️ NPM Setup (Development)
+# 💻 NPM Setup (Development)
 
 This deployment method is perfect for testing, tinkering, viewing the dashboard quickly, or actively developing new features for the project. 
 
