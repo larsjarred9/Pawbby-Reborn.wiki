@@ -1,3 +1,5 @@
+Here is the fully updated markdown for your Wiki! I've inserted the new Step 3 and shifted the rest down:
+
 # 🚀 PM2 Deployment (Recommended)
 
 Because Pawbby Reborn needs to constantly listen to your local Wi-Fi to track exactly when your cat visits the litter box, **it needs to stay awake 24/7**. 
@@ -27,26 +29,32 @@ Install all required Node.js packages:
 npm install
 ```
 
-**3. Install PM2 globally**  
+**3. Run the Setup Wizard**  
+Initialize your database and generate your configuration file using our interactive setup wizard:
+```bash
+npm run setup
+```
+
+**4. Install PM2 globally**  
 Since PM2 is a system-wide tool, you'll need to install it globally using `sudo`:
 ```bash
 sudo npm install -g pm2
 ```
 
-**4. Build the production application**  
+**5. Build the production application**  
 Compile the Nuxt 4 frontend into an optimized, lightning-fast production bundle:
 ```bash
 npm run build
 ```
 
-**5. Start the application in the background**  
+**6. Start the application in the background**  
 Move back to the root folder and tell PM2 to start the application using our pre-configured ecosystem file:
 ```bash
 cd ..
 pm2 start ecosystem.config.cjs --env production
 ```
 
-**6. Enable auto-start on reboot**  
+**7. Enable auto-start on reboot**  
 Tell PM2 to automatically wake up and start Pawbby Reborn whenever your device restarts:
 ```bash
 pm2 save
@@ -54,7 +62,7 @@ pm2 startup
 ```
 *(Note: `pm2 startup` might output a custom command for you to copy-paste and run depending on your Linux distribution. Follow any instructions it prints!)*
 
-**7. Access the Dashboard**  
+**8. Access the Dashboard**  
 Open a web browser and navigate to `http://localhost:3333`. 
 *(If you are accessing the dashboard from a different computer or phone, replace `localhost` with the IP address of the device running Pawbby Reborn, e.g., `http://192.168.1.50:3333`).*
 
