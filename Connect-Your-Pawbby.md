@@ -9,6 +9,8 @@ These credentials are stored on your device but are not exposed by Pawbby's soft
 
 This is a one-time setup. Once completed, Pawbby Reborn communicates directly with your devices over your local network and no longer relies on the Pawbby cloud.
 
+> In case of power outage or resetting your device, the local key will be re-rolled. You may need to repeat Step 4 in that case.
+
 ### 🎯 What we'll do
 
 1. 📱 [Connect your Pawbby devices to Smart Life](#-step-1-connect-your-devices-to-the-smart-life-app)
