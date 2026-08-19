@@ -1,3 +1,5 @@
+##🏠 Home Assistant Add‐on
+
 This deployment method is an easy way to run Pawbby Reborn for seamless 24/7 background operation. 
 It integrates directly into Home Assistant OS / Supervised, boots automatically with your system, monitors litter box events continuously, and allows you to access the dashboard directly from your Home Assistant sidebar via Ingress.
 
